@@ -1,0 +1,9 @@
+# Brand configurations
+# Example:
+# brand_one:
+#   name: "Brand One"
+#   metricool_id: "12345" # No longer in use, will be removed.
+#   colors:
+#     primary: "#FF0000"
+#     secondary: "#000000"
+#   logo_path: "path/to/logo1.png"
