@@ -1,0 +1,10 @@
+# Core libraries
+requests
+PyYAML
+Jinja2
+
+# Database
+SQLAlchemy
+
+# PDF Generation
+weasyprint
