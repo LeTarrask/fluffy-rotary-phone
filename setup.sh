@@ -1,0 +1,27 @@
+#!/bin/bash
+
+echo "Setting up the Social Media Reporter..."
+
+# Create a virtual environment
+if [ ! -d ".venv" ]; then
+    echo "Creating virtual environment..."
+    python3 -m venv .venv
+fi
+
+# Activate the virtual environment
+source .venv/bin/activate
+
+# Install Python dependencies
+echo "Installing Python dependencies from requirements.txt..."
+pip install -r social_media_reporter/requirements.txt
+
+# Create data directories if they don't exist
+DATA_DIR="social_media_reporter/data"
+mkdir -p "$DATA_DIR/thumbnails"
+mkdir -p "$DATA_DIR/raw_responses"
+
+# Initialize the SQLite database schema
+echo "Initializing the SQLite database schema..."
+python social_media_reporter/src/core/db_setup.py
+
+echo "Setup complete. To activate the virtual environment, run: source .venv/bin/activate"
