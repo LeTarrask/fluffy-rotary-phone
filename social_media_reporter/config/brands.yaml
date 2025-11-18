@@ -1,0 +1,23 @@
+# Brand configurations
+# Example:
+brand_one:
+  name: "Brand One"
+  template: "brand1_template.html"
+  accounts:
+    instagram: "instagram_user_id"
+    facebook: "facebook_page_id"
+    youtube: "youtube_channel_id"
+    tiktok: "tiktok_username"
+  colors:
+    primary: "#FF0000"
+    secondary: "#000000"
+  logo_path: "path/to/logo1.png"
+
+brand_two:
+  name: "Brand Two"
+  template: "brand2_template.html"
+  accounts:
+    instagram: "another_ig_user_id"
+  colors:
+    primary: "#0000FF"
+    secondary: "#333333"

@@ -1,0 +1,7 @@
+# Competitor accounts to track
+competitor_one:
+  accounts:
+    instagram: "competitor_ig"
+    facebook: "competitor_fb"
+    youtube: "competitor_yt"
+    tiktok: "competitor_tt"

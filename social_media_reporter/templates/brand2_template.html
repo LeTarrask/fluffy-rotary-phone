@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ name }} - Social Media Report</title>
+    <link rel="stylesheet" href="base_styles.css">
+    <style>
+        .header {
+            border-bottom: 2px solid {{ colors.primary }};
+        }
+        .header h1, .metric-box .count {
+            color: {{ colors.primary }};
+        }
+        h2 {
+            color: {{ colors.secondary }};
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        {% if logo_path %}<img src="{{ logo_path }}" alt="{{ name }} Logo">{% endif %}
+        <div>
+            <h1>{{ name }}</h1>
+            <div>Social Media Report</div>
+        </div>
+        <div class="report-date">{{ report_date }}</div>
+    </div>
+
+    <div class="section">
+        <h2>Follower Growth</h2>
+        <div class="metrics-grid">
+            {% for platform, count in follower_counts.items() %}
+            <div class="metric-box">
+                <div class="platform">{{ platform }}</div>
+                <div class="count">{{ "{:,.0f}".format(count) }}</div>
+                <div>Followers</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Top Performing Posts</h2>
+        <div class="posts-grid">
+            {% for post in top_posts %}
+            <div class="post">
+                <img src="{{ post.thumbnail_path }}" alt="Post thumbnail">
+                <div class="post-stats">
+                    <strong>Likes:</strong> {{ "{:,.0f}".format(post.likes) }}<br>
+                    <strong>Comments:</strong> {{ "{:,.0f}".format(post.comments) }}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Ignore sensitive files
+social_media_reporter/config/api_credentials.yaml
+
+# Ignore database files
+social_media_reporter/data/reports.db
+
+# Ignore generated reports
+social_media_reporter/data/reports/
+
+# Ignore raw API responses
+social_media_reporter/data/raw_responses/
+
+# Ignore downloaded thumbnails
+social_media_reporter/data/thumbnails/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+social_media_reporter/**/__pycache__/
+
+# Ignore virtual environment
+.venv/
